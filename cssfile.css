@@ -1,0 +1,60 @@
+/* Body styling */
+body {
+    background: #ffdde6; /* Light pink background */
+    font-family: 'Dancing Script', cursive; /* Italian-style font */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+/* Shiny floating background lights */
+.shine {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.4);
+    filter: blur(60px);
+    border-radius: 50%;
+    animation: float 6s infinite ease-in-out alternate;
+}
+
+.shine:nth-child(1) { top: 10%; left: 20%; }
+.shine:nth-child(2) { top: 60%; left: 70%; }
+.shine:nth-child(3) { top: 30%; left: 50%; }
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    100% { transform: translateY(-40px); }
+}
+
+/* Birthday Card Box */
+.card {
+    background: white;
+    padding: 40px 60px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 25px rgba(255, 100, 150, 0.4);
+    text-align: center;
+    border: 3px solid #ffb3c6;
+    position: relative;
+    z-index: 10;
+    animation: pop 1s ease-out;
+}
+
+@keyframes pop {
+    0% { transform: scale(0.7); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.card h1 {
+    font-size: 50px;
+    color: #ff4f7b;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 28px;
+    color: #333;
+}
